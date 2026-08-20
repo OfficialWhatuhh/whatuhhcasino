@@ -1,5 +1,5 @@
 # Lucky Six
-
+https://officialwhatuhh.github.io/whatuhhcasino/
 Lucky Six is a static browser game built for GitHub Pages. It uses fictional, non-redeemable credits and stores progress locally in the player's browser.
 
 ## Included in this starter build
